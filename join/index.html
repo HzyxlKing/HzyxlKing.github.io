@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Join a poker group</title>
+<meta property="og:title" content="Join a poker group">
+<meta property="og:description" content="Invitation to a group in the app Poker Hand Tracker">
+<meta property="og:image" content="https://hzyxlking.github.io/icon.png">
+<link rel="icon" href="/icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <img src="/icon.png" alt="">
+  <h1>You are invited to a poker group</h1>
+  <p>In Poker Hand Tracker friends share hands and think them through together, decision by decision.</p>
+  <ol id="invitation">
+    <li>New here? Download the app and open the file. Android asks once whether this source may install apps.
+      <a class="button" href="https://github.com/HzyxlKing/poker-hand-tracker-app/releases/latest/download/poker-hand-tracker.apk">Download for Android</a></li>
+    <li>Then open the invitation in the app.
+      <a class="button main" id="open" href="#">Open invitation</a></li>
+    <li>If the button does nothing, enter this code in the app under “Groups”:
+      <span id="code"></span></li>
+  </ol>
+  <p id="broken" hidden>This link is not complete. Ask your friend to send it again.</p>
+  <p class="dim">There is no version for iPhones yet. This page stores nothing.</p>
+</main>
+<script src="join.js"></script>
+</body>
+</html>

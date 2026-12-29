@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.pokerhandtracker",
+      "sha256_cert_fingerprints": ["41:96:94:95:7E:55:3D:20:BF:4C:ED:65:53:A1:A5:4A:2A:95:FC:92:F8:89:3F:0E:9B:92:3A:13:9B:20:14:30"]
+    }
+  }
+]
